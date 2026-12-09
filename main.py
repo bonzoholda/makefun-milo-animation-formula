@@ -1,6 +1,8 @@
 """make.fun bounty: Scene-Locked: The Milo Animation Formula.
 
 Writes one line of text to /output/entry.txt (1-280 characters, UTF-8).
+The formula locks the character once (face, voice, coat, light) and varies
+only the scene, so every cut reads as one continuous shot.
 """
 
 import os
