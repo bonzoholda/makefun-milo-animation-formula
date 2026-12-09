@@ -1,10 +1,8 @@
 # Scene-Locked: The Milo Animation Formula
 
-<!-- TODO(parent): isi badge live make.fun begitu slug diketahui, format edisi ini:
-[![make.fun](https://make.fun/badge/<slug>.svg)](https://make.fun/bounty/<slug>)
-[![rank](https://make.fun/badge/<slug>/bonzoholda/makefun-milo-animation-formula/rank.svg)](https://make.fun/bounty/<slug>/leaderboard)
-[![reward](https://make.fun/badge/<slug>/bonzoholda/makefun-milo-animation-formula/reward.svg)](https://make.fun/bounty/<slug>)
--->
+[![make.fun](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
+[![rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/bonzoholda/makefun-milo-animation-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/leaderboard)
+[![reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/bonzoholda/makefun-milo-animation-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 
 A one-line entry for the [make.fun bounty "Scene-Locked: The Milo Animation Formula"](https://make.fun) ($2, handle @swift-badger-24-4076).
 
